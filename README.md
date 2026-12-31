@@ -51,34 +51,34 @@ The global time-series database and real-time data streaming market is estimated
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   **Columnar OLAP database with time-series capabilities**—**12.2M points/s ingest**, **~0.5 bytes/point** storage, **59 ms** for 20,000-series aggregation [citation:12]. **Time-series features**: `SAMPLE BY`, materialized views, Kafka engine for near-real-time [citation:11]. **Best for**: teams wanting the highest ingestion and query performance for time-series and logs—accepting that it is not a dedicated TSDB and lacks native time-series optimizations.
 
-- **[InfluxDB 3 Core](https://github.com/influxdata/influxdb)** [![GitHub stars](https://img.shields.io/github/stars/influxdata/influxdb?style=social&color=white)](https://github.com/influxdata/influxdb/stargazers)  
+- **[InfluxDB 3 Core](https://github.com/influxdata/influxdb)** [![GitHub_Stars](https://img.shields.io/github/stars/influxdata/influxdb?style=social&color=white)](https://github.com/influxdata/influxdb/stargazers)  
   **Free, open-source InfluxDB 3** (MIT/Apache 2.0)—single-node workloads querying recent data [citation:16]. **Critical limitation**: **432 Parquet files per query** (~72 hours per table) with **no compaction**—long-history analytics require Enterprise (quote-only) [citation:16][citation:24]. **Performance**: InfluxDB 2.x showed **6.1 s** for 20,000-series aggregation in one benchmark—the "cardinality collapse" [citation:12]. **Best for**: recent-data monitoring and edge nodes that don't need HA—accepting the file cap and cardinality limitations.
 
-- **[TimescaleDB](https://github.com/timescale/timescaledb)** [![GitHub stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers)  
+- **[TimescaleDB](https://github.com/timescale/timescaledb)** [![GitHub_Stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers)  
   **Postgres extension for time-series**—hypertables, continuous aggregates, compression [citation:1]. **Performance**: **1.2M points/s ingest**, **25.1 bytes/point** storage, **1.2 s** for 20,000-series aggregation [citation:12]. **Best for**: teams already on Postgres wanting time-series capabilities—accepting that purpose-built engines outperform it on ingestion, compression, and high-cardinality queries [citation:12].
 
-- **[QuestDB](https://github.com/questdb/questdb)** [![GitHub stars](https://img.shields.io/github/stars/questdb/questdb?style=social&color=white)](https://github.com/questdb/questdb/stargazers)  
+- **[QuestDB](https://github.com/questdb/questdb)** [![GitHub_Stars](https://img.shields.io/github/stars/questdb/questdb?style=social&color=white)](https://github.com/questdb/questdb/stargazers)  
   **High-performance time-series database with three-tier storage**—**WAL hot ingest**, **real-time SQL on live data**, **Parquet cold storage** [citation:19]. **SQL extensions**: `SAMPLE BY`, `LATEST ON`, `ASOF JOIN`, `WINDOW JOIN`, `HORIZON JOIN` [citation:19][citation:27]. **Performance**: **2.38M points/s ingest**, **20.4 bytes/point** storage, **84.5 ms** for 20,000-series aggregation [citation:12]. **Best for**: teams wanting SQL-native time-series with market-data joins and Parquet archival—accepting that it is not a general-purpose OLAP engine.
 
-- **[Apache Druid](https://github.com/apache/druid)** [![GitHub stars](https://img.shields.io/github/stars/apache/druid?style=social&color=white)](https://github.com/apache/druid/stargazers)  
+- **[Apache Druid](https://github.com/apache/druid)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/druid?style=social&color=white)](https://github.com/apache/druid/stargazers)  
   **Real-time analytics database** optimized for fixed-dimension time-series with ingest-time rollup [citation:11]. **Best for**: teams needing cheap dashboard queries with pre-aggregation—accepting complex multi-role operations.
 
-- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
+- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub_Stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
   **Fast, cost-effective time-series database**—single-node and cluster versions under Apache 2.0 [citation:20]. **Performance**: **10.2M points/s ingest**, **0.63 bytes/point** storage, **109 ms** for 20,000-series aggregation in one benchmark [citation:12]. **Capabilities**: PromQL-like MetricsQL, high cardinality optimization, up to **70× compression** vs. TimescaleDB, high-latency IO optimization [citation:20]. **Best for**: teams wanting the highest ingestion and compression performance—accepting that it is metrics-focused, not full SQL.
 
-- **[Apache IoTDB](https://github.com/apache/iotdb)** [![GitHub stars](https://img.shields.io/github/stars/apache/iotdb?style=social&color=white)](https://github.com/apache/iotdb/stargazers)  
+- **[Apache IoTDB](https://github.com/apache/iotdb)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/iotdb?style=social&color=white)](https://github.com/apache/iotdb/stargazers)  
   **IoT-native time-series database** with TsFile columnar format, edge-cloud sync, and high-throughput ingestion for industrial telemetry.
 
-- **[Apache Pinot](https://github.com/apache/pinot)** [![GitHub stars](https://img.shields.io/github/stars/apache/pinot?style=social&color=white)](https://github.com/apache/pinot/stargazers)  
+- **[Apache Pinot](https://github.com/apache/pinot)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/pinot?style=social&color=white)](https://github.com/apache/pinot/stargazers)  
   **Real-time distributed OLAP datastore** for high-QPS user-facing analytics [citation:11]. **Best for**: teams needing sub-second p99 at high concurrency—accepting denormalized table requirements.
 
-- **[GreptimeDB](https://github.com/GreptimeTeam/greptimedb)** [![GitHub stars](https://img.shields.io/github/stars/GreptimeTeam/greptimedb?style=social&color=white)](https://github.com/GreptimeTeam/greptimedb/stargazers)  
+- **[GreptimeDB](https://github.com/GreptimeTeam/greptimedb)** [![GitHub_Stars](https://img.shields.io/github/stars/GreptimeTeam/greptimedb?style=social&color=white)](https://github.com/GreptimeTeam/greptimedb/stargazers)  
   **Cloud-native distributed time-series database** written in Rust, combining SQL/PromQL unified queries with object-storage scalability.
 
-- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers)  
+- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers)  
   **Vendor-agnostic telemetry pipeline** for receiving, processing, and exporting time-series metrics, logs, and traces [citation:7].
 
 **Frameworks for building custom systems**: For **maximum ingestion and compression performance**, **VictoriaMetrics** delivers 10.2M points/s and 0.63 bytes/point—accepting metrics-focused capabilities [citation:12][citation:20]. For **SQL-native time-series with market-data joins**, **QuestDB** provides `ASOF JOIN`, `WINDOW JOIN`, and `HORIZON JOIN` with Parquet archival [citation:19][citation:27]. For **Postgres compatibility**, **TimescaleDB** provides hypertables and continuous aggregates—accepting slower high-cardinality performance [citation:12]. For **free recent-data monitoring**, **InfluxDB 3 Core** is MIT/Apache 2.0—accepting the 432-file cap [citation:16]. For **ad-hoc SQL and logs**, **ClickHouse** delivers 59 ms cardinality queries—accepting that it is not a dedicated TSDB [citation:12]. **No open-source project matches Tiger Cloud's managed operations with published pricing** or **Confluent's Kafka-native materialized views with idle-zero billing** [citation:1].
