@@ -1,6 +1,6 @@
 # Awesome-Time-Series-Data-Streaming
 
-# Top Time-Series Data Streaming Ecosystem
+## Top Time-Series Data Streaming Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Real-Time Ingestion, Time-Partitioned Storage & Self-Hosted TSDB Engines*  
